@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الدرر كوزمتك — منتجات تجميل عالية الجودة للشفاه والخدود والعيون">
+  <meta name="keywords" content="الدرر كوزمتك, مكياج, تجميل, أحمر شفاه, هايلايتر, ALDURR Cosmetics">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="الدرر كوزمتك — لتكوني محط الأنظار بجمالك">
+  <meta property="og:description" content="منتجات تجميل عالية الجودة تحكي قصة جمالك الفريد">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#c8768a">
+  <!-- Prevent Clickjacking -->
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; img-src 'self' data: https:;">
+  <title>الدرر كوزمتك — لتكوني محط الأنظار بجمالك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== ANNOUNCEMENT BAR ===== -->
+  <div class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <span>🚚 توصيل مجاني للطلبات فوق 500 جنية مصري</span>
+      <span class="sep">|</span>
+      <span>💳 تقسيط ميسر مع تابي وتمارا</span>
+      <span class="sep">|</span>
+      <span>✅ منتجات أصلية 100%</span>
+    </div>
+    <button class="topbar-close" onclick="document.getElementById('topbar').remove()" aria-label="إغلاق">✕</button>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="header" id="header">
+    <nav class="navbar" role="navigation" aria-label="القائمة الرئيسية">
+      <div class="nav-container">
+
+        <!-- Logo -->
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+          <img src="logo.png" alt="ALDURR Cosmetics logo" class="logo-img">
+          <span class="logo-text">Cosmetics<span class="logo-so">ALDURR</span> </span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <ul class="nav-links" id="navLinks">
+          <li class="has-dropdown">
+            <a href="category.html?cat=lips" class="nav-item">
+              الشفاه <span class="arrow">▾</span>
+            </a>
+            <div class="dropdown">
+              <div class="dropdown-grid">
+                <div class="dropdown-col">
+                  <p class="dropdown-title">منتجات الشفاه</p>
+                  <a href="category.html?cat=lip-gloss">ملمع الشفاه</a>
+                  <a href="category.html?cat=lip-cream">أحمر شفاه كريمي</a>
+                  <a href="category.html?cat=lip-matte">أحمر شفاه مطفي</a>
+                  <a href="category.html?cat=lip-liner">محددات الشفاه</a>
+                  <a href="category.html?cat=lip-tattoo">تاتو الشفاه</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="has-dropdown">
+            <a href="category.html?cat=cheeks" class="nav-item">
+              الخدود <span class="arrow">▾</span>
+            </a>
+            <div class="dropdown">
+              <div class="dropdown-grid">
+                <div class="dropdown-col">
+                  <p class="dropdown-title">منتجات الخدود</p>
+                  <a href="category.html?cat=blush">أحمر خدود</a>
+                  <a href="category.html?cat=highlighter">هايلايتر</a>
+                  <a href="category.html?cat=bronzer">برونزر</a>
+                  <a href="category.html?cat=contour">كونتور</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><a href="category.html?cat=eyes" class="nav-item">العيون</a></li>
+          <li><a href="category.html?cat=tools" class="nav-item">الفرش والأدوات</a></li>
+          <li><a href="category.html?cat=gifts" class="nav-item">فن الإهداء</a></li>
+          <li><a href="category.html?cat=deals" class="nav-item nav-deals">مجموعات توفيرية 🔥</a></li>
+        </ul>
+
+        <!-- Nav Icons -->
+        <div class="nav-icons">
+          <button class="icon-btn" onclick="toggleSearch()" aria-label="بحث">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+          <a href="wishlist.html" class="icon-btn" aria-label="قائمة الأمنيات">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z"/></svg>
+          </a>
+          <a href="account.html" class="icon-btn" aria-label="حسابي">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </a>
+          <button class="icon-btn cart-icon-btn" onclick="toggleCart()" aria-label="سلة التسوق">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button class="hamburger" onclick="toggleMenu()" aria-label="فتح القائمة" aria-expanded="false" id="hamburgerBtn">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search-bar" id="searchBar" hidden>
+      <div class="search-inner">
+        <input type="search" placeholder="ابحثي عن منتج..." id="searchInput" autocomplete="off">
+        <button class="search-btn" onclick="doSearch()">بحث</button>
+        <button class="search-close" onclick="toggleSearch()">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO SLIDER ===== -->
+  <section class="hero" aria-label="الشريط الترحيبي">
+    <div class="hero-slider" id="heroSlider">
+
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <div class="slide-bg" style="background:linear-gradient(135deg,#fdf0f3 0%,#fce8ed 60%,#f9dde5 100%)"></div>
+        <div class="slide-content">
+          <span class="hero-eyebrow">✦ كولكشن ربيع 2026</span>
+          <h1 class="hero-title">لتكوني محط <span>الأنظار</span><br>بجمالك</h1>
+          <p class="hero-sub">منتجات تجميل عالية الجودة تحكي قصة جمالك الفريد — من الشفاه إلى العيون</p>
+          <div class="hero-btns">
+            <a href="category.html" class="btn-primary">تسوقي الآن</a>
+            <a href="#categories" class="btn-outline">اكتشفي الكولكشن</a>
+          </div>
+        </div>
+        <div class="slide-visual">
+          <div class="hero-circle">💄</div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <div class="slide-bg" style="background:linear-gradient(135deg,#f0e8f5 0%,#e8d8f0 60%,#ddc8e8 100%)"></div>
+        <div class="slide-content">
+          <span class="hero-eyebrow">✦ جديدنا</span>
+          <h1 class="hero-title">هايلايتر <span>الصيف</span><br>الجديد</h1>
+          <p class="hero-sub">توهجي بأجمل إطلالاتك مع هايلايتر الدرر كوزمتك — ألوان تناسب كل البشرات</p>
+          <div class="hero-btns">
+            <a href="category.html?cat=highlighter" class="btn-primary">تسوقي الهايلايتر</a>
+          </div>
+        </div>
+        <div class="slide-visual">
+          <div class="hero-circle" style="background:linear-gradient(135deg,#e8d8f0,#f0e8f5)">✨</div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <div class="slide-bg" style="background:linear-gradient(135deg,#fdeef2 0%,#f9e0e8 60%,#f5d0dc 100%)"></div>
+        <div class="slide-content">
+          <span class="hero-eyebrow">✦ عرض محدود</span>
+          <h1 class="hero-title">مجموعات <span>توفيرية</span><br>حصرية</h1>
+          <p class="hero-sub">وفري أكثر مع باقاتنا المميزة — جمال حقيقي بسعر أقل</p>
+          <div class="hero-btns">
+            <a href="category.html?cat=deals" class="btn-primary">اكتشفي العروض</a>
+          </div>
+        </div>
+        <div class="slide-visual">
+          <div class="hero-circle" style="background:linear-gradient(135deg,#f9e0e8,#fdeef2)">🎁</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <button class="slider-btn slider-prev" onclick="changeSlide(-1)" aria-label="السابق">‹</button>
+    <button class="slider-btn slider-next" onclick="changeSlide(1)" aria-label="التالي">›</button>
+    <div class="slider-dots" id="sliderDots">
+      <button class="dot active" onclick="goToSlide(0)" aria-label="شريحة 1"></button>
+      <button class="dot" onclick="goToSlide(1)" aria-label="شريحة 2"></button>
+      <button class="dot" onclick="goToSlide(2)" aria-label="شريحة 3"></button>
+    </div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>✦ شحن مجاني للطلبات فوق 500 جنية مصري</span>
+      <span>✦ أحمر شفاه كريمي الجديد</span>
+      <span>✦ هايلايتر الصيف 2026</span>
+      <span>✦ تقسيط ميسر بدون فوائد مع تابي</span>
+      <span>✦ جودة تحت إشراف خبراء تجميل</span>
+      <span>✦ شحن مجاني للطلبات فوق 500 جنية مصري</span>
+      <span>✦ أحمر شفاه كريمي الجديد</span>
+      <span>✦ هايلايتر الصيف 2026</span>
+      <span>✦ تقسيط ميسر بدون فوائد مع تابي</span>
+      <span>✦ جودة تحت إشراف خبراء تجميل</span>
+    </div>
+  </div>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="section" id="categories" aria-label="الفئات">
+    <div class="section-header">
+      <h2 class="section-title">تسوقي حسب الفئة</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="cats-grid">
+      <a href="category.html?cat=lips" class="cat-card" style="--cat-from:#fce8ed;--cat-to:#f5c0d0">
+        <div class="cat-icon">💋</div>
+        <p class="cat-name">الشفاه</p>
+      </a>
+      <a href="category.html?cat=cheeks" class="cat-card" style="--cat-from:#fce8f0;--cat-to:#f9d0de">
+        <div class="cat-icon">✨</div>
+        <p class="cat-name">الخدود</p>
+      </a>
+      <a href="category.html?cat=eyes" class="cat-card" style="--cat-from:#f5e8f5;--cat-to:#e8c8e8">
+        <div class="cat-icon">👁</div>
+        <p class="cat-name">العيون</p>
+      </a>
+      <a href="category.html?cat=tools" class="cat-card" style="--cat-from:#f8f0e8;--cat-to:#f0d8c0">
+        <div class="cat-icon">🖌</div>
+        <p class="cat-name">الفرش والأدوات</p>
+      </a>
+      <a href="category.html?cat=gifts" class="cat-card" style="--cat-from:#e8f5f0;--cat-to:#c8e8d8">
+        <div class="cat-icon">🎁</div>
+        <p class="cat-name">فن الإهداء</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== PROMO BANNER ===== -->
+  <div class="promo-banner">
+    <div class="promo-content">
+      <span class="promo-badge">عروض حصرية</span>
+      <h2>مجموعات توفيرية</h2>
+      <p>وفري أكثر مع باقاتنا المميزة — لأن الجمال لا يحتاج ميزانية كبيرة</p>
+      <a href="category.html?cat=deals" class="btn-primary" style="margin-top:1.5rem;display:inline-block">اكتشفي العروض</a>
+    </div>
+    <div class="promo-deco" aria-hidden="true">🌸</div>
+  </div>
+
+  <!-- ===== PRODUCTS: الشفاه ===== -->
+  <section class="section" aria-label="منتجات الشفاه">
+    <div class="section-header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+      <div>
+        <h2 class="section-title" style="text-align:right">الشفاه</h2>
+        <div class="underline" style="margin:0.4rem 0 0"></div>
+      </div>
+      <a href="category.html?cat=lips" class="view-all-link">عرض الكل ←</a>
+    </div>
+    <div class="prod-grid" id="lipsGrid">
+      <!-- Products injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS: الخدود ===== -->
+  <section class="section" style="padding-top:1rem" aria-label="منتجات الخدود">
+    <div class="section-header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+      <div>
+        <h2 class="section-title" style="text-align:right">الخدود</h2>
+        <div class="underline" style="margin:0.4rem 0 0"></div>
+      </div>
+      <a href="category.html?cat=cheeks" class="view-all-link">عرض الكل ←</a>
+    </div>
+    <div class="prod-grid" id="cheeksGrid">
+      <!-- Products injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===== HASHTAG BANNER ===== -->
+  <div class="brand-banner">
+    <h2 class="hashtag-tag">#الدرر_كوزمتكس</h2>
+    <p>شاركينا إطلالتك بوضع تاق <span class="hashtag">@Alsocosmetics</span> لفرصة الظهور معنا ✨</p>
+    <div class="brand-btns">
+      <a href="#" class="btn-outline">شاركي صورتك</a>
+      <a href="https://instagram.com/alsocosmetics" target="_blank" rel="noopener noreferrer" class="btn-primary">تابعينا على انستقرام</a>
+    </div>
+  </div>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testi-section" aria-label="آراء العملاء">
+    <div class="section-header">
+      <h2 class="section-title">آراء عملائنا</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="testi-slider" id="testiSlider">
+      <div class="testi-track" id="testiTrack">
+        <!-- injected by JS -->
+      </div>
+    </div>
+    <div class="testi-dots" id="testiDots"></div>
+    <div style="text-align:center;margin-top:1.5rem">
+      <a href="testimonials.html" class="view-all-link">عرض جميع التقييمات ←</a>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <div class="features">
+    <div class="feat">
+      <div class="feat-icon" aria-hidden="true">💳</div>
+      <p class="feat-title">تابي وتمارا</p>
+      <p class="feat-sub">مرونة في الدفع بأقساط ميسرة بدون فوائد</p>
+    </div>
+    <div class="feat">
+      <div class="feat-icon" aria-hidden="true">🚚</div>
+      <p class="feat-title">توصيل سريع</p>
+      <p class="feat-sub">طلبك يوصلك لباب بيتك في أسرع وقت</p>
+    </div>
+    <div class="feat">
+      <div class="feat-icon" aria-hidden="true">🌟</div>
+      <p class="feat-title">جودة عالية</p>
+      <p class="feat-sub">تحت إشراف خبراء تجميل معتمدين</p>
+    </div>
+    <div class="feat">
+      <div class="feat-icon" aria-hidden="true">🔄</div>
+      <p class="feat-title">إرجاع سهل</p>
+      <p class="feat-sub">سياسة استرجاع مرنة خلال 3 أيام</p>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <!-- Top Section with Branding -->
+    <div class="footer-header">
+      <div class="footer-logo-section">
+        <a href="index.html" class="footer-logo"><img src="logo.png" alt="ALDURR" class="footer-logo-img">Cosmetics <span>ALDURR</span></a>
+        <p class="footer-desc">في الدرر كوزمتك نبتكر بلمسة إبداعية لنقدّم منتجات عالية الجودة تحكي قصة علامة فريدة تجمع بين الأناقة والتميز</p>
+      </div>
+      
+      <div class="footer-legal">
+        <div class="legal-item">
+          <p class="legal-label">السجل التجاري</p>
+          <p class="legal-value">1010877903</p>
+        </div>
+        <div class="legal-item">
+          <p class="legal-label">الرقم الضريبي</p>
+          <p class="legal-value">311643060900003</p>
+        </div>
+        <div class="legal-item">
+          <a href="https://www.mom.gov.sa/" target="_blank" rel="noopener noreferrer" class="saudi-logo-link" aria-label="وزارة الموارد البشرية">
+            <svg viewBox="0 0 24 24" class="saudi-icon"><path fill="currentColor" d="M12 2L2 7v10a8 8 0 0010 7.73A8 8 0 0022 17V7l-10-5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Grid -->
+    <div class="footer-content">
+      <!-- Right Column -->
+      <div class="footer-right">
+        <div class="footer-col">
+          <p class="footer-col-title">المدونة</p>
+          <ul class="footer-links">
+            <li><a href="blog.html">مقالاتنا</a></li>
+            <li><a href="faq.html">الأسئلة الشائعة</a></li>
+            <li><a href="about.html">عن الدرر</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">سياسة الاستخدام و الخصوصية</p>
+          <ul class="footer-links">
+            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="terms.html">شروط الاستخدام</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">صيغات الحملة</p>
+          <ul class="footer-links">
+            <li><a href="campaigns.html">حملاتنا الحالية</a></li>
+            <li><a href="deals.html">مجموعات توفيرية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">للشكاوى والاستفسارات</p>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/+249997469140" target="_blank" rel="noopener noreferrer">واتساب</a></li>
+            <li><a href="mailto:info@aldurrcosmetics.com">البريد الإلكتروني</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Center: Social & Legal -->
+      <div class="footer-center">
+        <div class="footer-social-wrapper">
+          <a href="https://wa.me/+249997469140" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-9.746 9.798c0 2.722.889 5.25 2.53 7.313l-2.691 9.829 10.112-3.295a9.833 9.833 0 007.115-9.516c0-5.455-4.431-9.883-9.869-9.883M6.75 12a5.25 5.25 0 1110.5 0 5.25 5.25 0 01-10.5 0Z"/></svg>
+            واتساب
+          </a>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://instagram.com/alsocosmetics" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="انستقرام">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </a>
+          <a href="https://twitter.com/alsocosmetics" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="تويتر">
+            <svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="https://snapchat.com/add/alsocosmetics" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="سناب شات">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+          </a>
+          <a href="https://tiktok.com/@alsocosmetics" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="تيك توك">
+            <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.68v13.7a2.4 2.4 0 11-4.8 0 2.4 2.4 0 014.8 0V9.5a7.6 7.6 0 0013.36 3.83v-3.63a4.25 4.25 0 01-.61-.04z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Payment & Bottom -->
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+      <div class="payment-section">
+        <div class="payment-methods">
+          <span class="pay-badge">🏦</span>
+          <span class="pay-badge">💳 VISA</span>
+          <span class="pay-badge">🏦 مدى</span>
+          <span class="pay-badge">💰 تابي</span>
+          <span class="pay-badge">💳 STC Pay</span>
+          <span class="pay-badge">🏦 SADAD</span>
+          <span class="pay-badge">💳 Visa</span>
+          <span class="pay-badge">💰 Google Pay</span>
+        </div>
+      </div>
+      <p class="footer-copyright">الحقوق محفوظة © 2026 ALDURR Cosmetics</p>
+    </div>
+  </footer>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()" hidden></div>
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="سلة التسوق" hidden>
+    <div class="cart-header">
+      <h2>سلة التسوق</h2>
+      <button onclick="toggleCart()" aria-label="إغلاق السلة">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <div style="font-size:48px;margin-bottom:1rem">🛍</div>
+        <p>سلتك فارغة</p>
+        <a href="category.html" class="btn-primary" style="margin-top:1rem;display:inline-block" onclick="toggleCart()">ابدئي التسوق</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" hidden>
+      <div class="cart-total">
+        <span>المجموع</span>
+        <span id="cartTotal">0 جنية</span>
+      </div>
+      <a href="checkout.html" class="btn-primary" style="display:block;text-align:center;margin-top:1rem">إتمام الشراء</a>
+    </div>
+  </aside>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="cart.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
